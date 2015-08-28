@@ -9,3 +9,4 @@
 | AppIcon | Uses as the window icon | Image URL |
 | Logo | Image to display on the login and about dialogs | Image URL |
 | Name | Centre name, displayed in the window title | MyCentre |
+| GUI.Console.Port | Local port to listen for console connections | 8080 |
